@@ -1,6 +1,6 @@
 ## Deskripsi
 Aplikasi ini merupakan project sederhana yang dibuat menggunakan **Flutter** untuk menampilkan tampilan dasar aplikasi **Toko Online**.  
-Project ini dibuat sebagai bagian dari **praktikum/pertemuan ke-3** untuk mempelajari dasar pembuatan **User Interface (UI)** pada Flutter.
+Project ini dibuat sebagai bagian dari **praktikum/pertemuan ke-3**.
 
 Pada aplikasi ini digunakan beberapa widget dasar Flutter seperti **MaterialApp**, **Scaffold**, **AppBar**, **Column**, **Flex**, **Expanded**, dan **SingleChildScrollView** untuk mengatur tampilan aplikasi.
 
